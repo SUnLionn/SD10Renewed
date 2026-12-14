@@ -48,9 +48,9 @@ Or
 Because the most recent editions are much more bloated with unnecessary software and features than the suggested versions.  
 
 ## Download  
-[SD10_Renewed_1.75.7z](https://www.mediafire.com/file/ohmlul9a38v8hhx/SD10_Renewed_1.75.7z/file)  
-psw: SklvxE<?bnWvod7f  
-SHA256: 3f4ec3d3b308956f4582787a7f8bee1291566e8b72e9d7ab3f6d39ebf93deaf2 *SD10_Renewed_1.75.7z    
+[SD10_Renewed_1.76.7z](https://www.mediafire.com/file/uadgcicfy2idndy/SD10_Renewed_1.76.7z/file)  
+psw: &q3Vcb66\dSk*Jme  
+SHA256: c9bd25443dd85c6cab4396b5e45ecc0dd0714f2247818eb4c01d0c5eefb747c9 *SD10_Renewed_1.76.7z    
 
 Use 7-Zip or WinRAR to extract, with the "Extract here" option in any directory, like X:\, D:\ etc.  
 
